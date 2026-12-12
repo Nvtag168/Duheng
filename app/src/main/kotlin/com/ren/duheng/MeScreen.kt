@@ -37,7 +37,7 @@ fun MeScreen(store: MoneyStore, version: Int, onChanged: () -> Unit) {
 
     Box(Modifier.fillMaxSize()) {
         Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 22.dp)) {
-            Spacer(Modifier.height(12.dp))
+            Spacer(Modifier.height(26.dp))
             Row(Modifier.fillMaxWidth().fallingIn(0), horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.Top) {
                 Column(Modifier.weight(1f)) {

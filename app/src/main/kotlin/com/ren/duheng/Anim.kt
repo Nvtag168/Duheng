@@ -25,12 +25,16 @@ private val DropEasing = CubicBezierEasing(0.22f, 0.9f, 0.28f, 1f)
 
 /** 逐块落下 */
 fun Modifier.fallingIn(index: Int): Modifier = composed {
-    val y = remember { Animatable(20f) }
+    val y = remember { Animatable(1f) }
     LaunchedEffect(Unit) {
-        delay((min(index, 11) * 22).toLong())
-        y.animateTo(0f, tween(durationMillis = 460, easing = DropEasing))
+        delay((min(index, 8) * 16).toLong())
+        y.animateTo(0f, tween(durationMillis = 340, easing = DropEasing))
     }
-    graphicsLayer { translationY = y.value.dp.toPx() }
+    graphicsLayer {
+        scaleX = 1f - y.value * 0.02f
+        scaleY = 1f - y.value * 0.02f
+        alpha = 1f - y.value * 0.15f
+    }
 }
 
 /** 按压缩放反馈 */

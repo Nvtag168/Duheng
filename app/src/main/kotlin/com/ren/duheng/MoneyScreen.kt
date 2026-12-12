@@ -26,7 +26,7 @@ fun MoneyScreen(store: MoneyStore, version: Int, onChanged: () -> Unit) {
     val daysLeft = 11
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 22.dp)) {
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(26.dp))
         PageTitle("记账", "十二月 · 预算 1,800 · 剩 $daysLeft 天", Modifier.fallingIn(0))
 
         Spacer(Modifier.height(14.dp))

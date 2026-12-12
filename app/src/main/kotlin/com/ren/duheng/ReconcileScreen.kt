@@ -22,7 +22,7 @@ fun ReconcileScreen(store: MoneyStore, version: Int, onChanged: () -> Unit) {
     val settled = pends.isEmpty()
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 22.dp)) {
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(26.dp))
         PageTitle("对账", "十二月 · 和兜里的现金对一次。", Modifier.fallingIn(0))
 
         Spacer(Modifier.height(14.dp))

@@ -12,8 +12,8 @@ object T {
     val paperTop = Color(0xFFF6F5EC)
     val card = Color(0xFFFFFDF7)
     val cardSolid = Color(0xFFFFFDF7)
-    val cline = Color(0xFFE3E0CE)
-    val navbg = Color(0xFFFAF9F1)
+    val cline = Color(0xFFD1CCB2)
+    val navbg = Color(0xFFF7F4E6)
     val ledgerLine = Color(0x0E166B4A)   // 账本横线
 
     // 墨与字（账页偏黄绿，用褐墨）
@@ -33,7 +33,7 @@ object T {
 
     // 墨卡：绿墨，字分三层
     val inkc = Color(0xFF232722)
-    val inkBig = Color(0xFFF3EFE1)
+    val inkBig = Color(0xFFF8F2E3)
     val inkSub = Color(0xFFA2D2BB)
     val inkMute = Color(0xFF8FA897)
     val acc = Color(0xFF4EBE90)

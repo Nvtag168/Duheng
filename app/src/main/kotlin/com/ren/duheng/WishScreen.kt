@@ -21,7 +21,7 @@ fun WishScreen(store: MoneyStore, version: Int, onChanged: () -> Unit) {
     val saved = 620.0
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(horizontal = 22.dp)) {
-        Spacer(Modifier.height(12.dp))
+        Spacer(Modifier.height(26.dp))
         PageTitle("清单", "先冷一周，再决定要不要。", Modifier.fallingIn(0))
 
         Spacer(Modifier.height(14.dp))
