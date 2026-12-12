@@ -2,11 +2,16 @@ package com.ren.duheng
 
 /** 更新日志：每发一版，在最前面加一条。 */
 
-const val CURRENT_VERSION = "v1.0.0.4"
+const val CURRENT_VERSION = "v1.0.0.5"
 
 data class Release(val version: String, val date: String, val points: List<String>)
 
 val RELEASES: List<Release> = listOf(
+    Release(
+        "v1.0.0.5", "12-12", listOf(
+            "切页动画去掉淡入，只留轻微放大，不再闪一下"
+        )
+    ),
     Release(
         "v1.0.0.4", "12-11", listOf(
             "正式版：从 v0.99 试用版转正",
